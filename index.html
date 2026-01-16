@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AL-FARSY ACADEMY | School Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AL-FARSY ACADEMY</h1>
+    <p class="motto">“Knowledge, Discipline & Excellence”</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('students')">Students</button>
+    <button onclick="showSection('results')">Results</button>
+    <button onclick="showSection('pastpapers')">Past Papers</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section active">
+    <h2>Welcome to AL-FARSY ACADEMY</h2>
+    <p class="welcome">
+        We are committed to nurturing disciplined, knowledgeable and morally upright students
+        prepared for the future.
+    </p>
+
+    <div class="info-box">
+        <h3>📘 School Vision</h3>
+        <p>To be a leading center of academic excellence and moral integrity.</p>
+    </div>
+
+    <div class="info-box">
+        <h3>🎯 School Mission</h3>
+        <p>
+            To provide quality education through dedication, innovation,
+            discipline and teamwork for holistic student development.
+        </p>
+    </div>
+</section>
+
+<!-- STUDENTS -->
+<section id="students" class="section">
+    <h2>Students List</h2>
+    <div id="studentsList" class="grid"></div>
+</section>
+
+<!-- STUDENT DETAILS -->
+<section id="studentDetails" class="section">
+    <button class="back" onclick="showSection('students')">⬅ Back</button>
+    <div id="detailsContent"></div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="section">
+    <h2>Students Results</h2>
+    <div id="resultsList" class="grid"></div>
+</section>
+
+<!-- PAST PAPERS -->
+<section id="pastpapers" class="section">
+    <h2>Past Examination Papers</h2>
+    <ul class="papers">
+        <li><a href="pastpapers/math.pdf" target="_blank">📄 Mathematics</a></li>
+        <li><a href="pastpapers/english.pdf" target="_blank">📄 English</a></li>
+        <li><a href="pastpapers/science.pdf" target="_blank">📄 Science</a></li>
+        <li><a href="pastpapers/history.pdf" target="_blank">📄 History</a></li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 AL-FARSY ACADEMY | All Rights Reserved</p>
+    <p> since 1965</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
